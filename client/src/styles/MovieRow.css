@@ -1,0 +1,77 @@
+.movie-row {
+  margin-bottom: 40px;
+  padding: 0 4%;
+}
+
+.row-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: var(--netflix-white);
+}
+
+.row-container {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.row-movies {
+  display: flex;
+  gap: 15px;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  padding: 10px 0 30px 0;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  margin: 0 60px;
+}
+
+.row-movies::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.row-arrow {
+  position: absolute;
+  top: 20px;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: var(--netflix-white);
+  width: 50px;
+  border: none;
+  font-size: 48px;
+  z-index: 100;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.row-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.row-arrow-left {
+  left: 0;
+}
+
+.row-arrow-right {
+  right: 0;
+}
+
+@media (max-width: 768px) {
+  .row-title {
+    font-size: 20px;
+  }
+
+  .row-arrow {
+    width: 40px;
+    font-size: 36px;
+  }
+
+  .row-movies {
+    margin: 0 45px;
+  }
+}

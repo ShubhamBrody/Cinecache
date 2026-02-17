@@ -1,0 +1,73 @@
+.home {
+  min-height: 100vh;
+  background-color: var(--netflix-black);
+}
+
+.home-content {
+  margin-top: -150px;
+  position: relative;
+  z-index: 3;
+  padding-bottom: 50px;
+}
+
+.home-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 20px;
+}
+
+.home-loading p {
+  font-size: 18px;
+  color: var(--netflix-light-gray);
+}
+
+.home-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  max-width: 500px;
+}
+
+.empty-state h1 {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.empty-state h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.empty-state p {
+  font-size: 18px;
+  color: var(--netflix-light-gray);
+  margin-bottom: 30px;
+}
+
+.scan-button {
+  background-color: var(--netflix-red);
+  color: white;
+  padding: 15px 40px;
+  font-size: 18px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.scan-button:hover {
+  background-color: #b20710;
+}
+
+@media (max-width: 768px) {
+  .home-content {
+    margin-top: -100px;
+  }
+}

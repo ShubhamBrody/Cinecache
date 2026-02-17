@@ -1,0 +1,133 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  background: linear-gradient(180deg, rgba(0,0,0,0.7) 10%, transparent);
+}
+
+.navbar.scrolled {
+  background-color: var(--netflix-black);
+}
+
+.navbar-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--netflix-red);
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.logo-text {
+  background: linear-gradient(90deg, var(--netflix-red), #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: var(--netflix-white);
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: var(--netflix-light-gray);
+}
+
+.ai-search-link {
+  padding: 6px 12px;
+  background: linear-gradient(135deg, rgba(229, 9, 20, 0.2) 0%, rgba(229, 9, 20, 0.1) 100%);
+  border-radius: 20px;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  transition: all 0.3s ease !important;
+}
+
+.ai-search-link:hover {
+  background: linear-gradient(135deg, rgba(229, 9, 20, 0.3) 0%, rgba(229, 9, 20, 0.2) 100%);
+  border-color: var(--netflix-red);
+  color: var(--netflix-white) !important;
+  transform: translateY(-1px);
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  background: transparent;
+  font-size: 20px;
+  padding: 5px;
+  color: var(--netflix-white);
+}
+
+.search-form {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search-form input {
+  padding: 8px 15px;
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 1px solid var(--netflix-white);
+  color: var(--netflix-white);
+  font-size: 14px;
+  outline: none;
+  width: 250px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 250px;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-logo {
+    font-size: 20px;
+  }
+}

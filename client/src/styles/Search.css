@@ -1,0 +1,221 @@
+.search-page {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 50px;
+}
+
+.search-header {
+  padding: 0 4%;
+  margin-bottom: 40px;
+}
+
+.search-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.search-header p {
+  font-size: 16px;
+  color: var(--netflix-light-gray);
+}
+
+.search-input-section {
+  padding: 0 4%;
+  margin-bottom: 30px;
+}
+
+.search-input-section form {
+  display: flex;
+  gap: 10px;
+  max-width: 800px;
+}
+
+.search-input-field {
+  flex: 1;
+  padding: 12px 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  color: var(--netflix-white);
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.search-input-field:focus {
+  border-color: var(--netflix-red);
+}
+
+.search-input-field:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.search-input-field::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.search-submit-button {
+  padding: 12px 30px;
+  background-color: var(--netflix-red);
+  border: none;
+  border-radius: 4px;
+  color: var(--netflix-white);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.search-submit-button:hover {
+  background-color: #c11119;
+}
+
+.search-results {
+  padding: 0 4%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.search-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 20px;
+}
+
+.search-loading p {
+  font-size: 18px;
+  color: var(--netflix-light-gray);
+}
+
+.search-empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.search-empty h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.search-empty p {
+  font-size: 18px;
+  color: var(--netflix-light-gray);
+}
+
+.search-filters {
+  padding: 0 4%;
+  margin-bottom: 30px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 0 4% 30px 4%;
+}
+
+.search-filters h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: var(--netflix-white);
+}
+
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 150px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  color: var(--netflix-light-gray);
+  font-weight: 500;
+}
+
+.filter-group select,
+.filter-group input {
+  padding: 8px 12px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  color: var(--netflix-white);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+  border-color: var(--netflix-red);
+}
+
+.filter-group select:hover,
+.filter-group input:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.filter-group select option {
+  background-color: var(--netflix-dark-gray);
+  color: var(--netflix-white);
+}
+
+.clear-filters-button {
+  padding: 8px 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  color: var(--netflix-white);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 38px;
+  align-self: flex-end;
+}
+
+.clear-filters-button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: var(--netflix-white);
+}
+
+@media (max-width: 768px) {
+  .search-results {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+  }
+
+  .search-header h1 {
+    font-size: 24px;
+  }
+
+  .search-input-section form {
+    flex-direction: column;
+  }
+
+  .search-submit-button {
+    width: 100%;
+  }
+
+  .filter-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+
+  .clear-filters-button {
+    width: 100%;
+    align-self: stretch;
+  }
+}

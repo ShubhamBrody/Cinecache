@@ -1,0 +1,38 @@
+{
+  "name": "cinecache",
+  "version": "1.0.0",
+  "description": "Netflix-like movie streaming application with AI-powered metadata extraction",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "nodemon server/server.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "scan": "node server/services/movieScanner.js",
+    "delete": "node server/scripts/deleteMovie.js",
+    "test-extraction": "node test-extraction.js",
+    "install-all": "npm install && cd client && npm install"
+  },
+  "keywords": [
+    "streaming",
+    "movies",
+    "netflix",
+    "ollama",
+    "tmdb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "https-proxy-agent": "^7.0.6",
+    "multer": "^1.4.5-lts.1",
+    "ollama": "^0.6.3",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}
